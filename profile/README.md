@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://utility-install-mac.github.io/.github/coreldraw2024mac">
+  <a href="https://soft-mac-install.github.io/.github/coreldrawmac">
     <img src="https://i.postimg.cc/7LTTZgxF/macos-badge-noborder.png" width="200">
   </a>
 </p>
